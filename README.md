@@ -2,6 +2,12 @@
 
 Synthetic, employer-facing demonstration of operational problem-solving in automotive service workflows. It is not a production product, patent claim, customer validation result, or connection to a vehicle, OEM system, DMS, telemetry feed, or proprietary API.
 
+## Live demonstration
+
+[Open the public HTTPS demonstration](https://automotive-service-intelligence.jeevansiddhabhaktula.chatgpt.site)
+
+The public site contains synthetic data and public research only. Private employment materials, credentials, personal documents, and outreach records are not included.
+
 ## Run locally
 
 Open `dist/index.html` directly or serve the `dist` folder with any static HTTP server. The `dist` folder is self-contained for the showcase, evidence note and presentation-ready employer briefs. The source Markdown reports and full EV evidence workspace remain beside it for auditability.
