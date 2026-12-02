@@ -1,0 +1,16 @@
+rank,opportunity,severity_15,frequency_15,differentiation_20,buyer_15,commercial_15,technical_10,accessibility_5,regulatory_5,total,decision,primary_evidence
+1,Workshop symptom diary,11,11,12,12,11,8,4,2,71,CONDITIONAL VALIDATION,14 intermittent;11 missing-evidence;8 repair/rework proxy signals
+2,Intermittent fault evidence recorder,12,10,13,11,10,8,4,2,70,CONDITIONAL VALIDATION,14 repeatability signals; manual-first feasibility
+3,Repair outcome verification,11,8,11,10,9,6,4,2,61,NO GO,8 repair/rework proxies; no repair-order linkage
+4,Warranty evidence preparation,10,6,12,10,9,6,3,2,58,NO GO,4 warranty/dispute-adjacent rows; buyer-specific
+5,Fleet unavailability reason packet,11,5,10,11,8,6,3,2,56,NO GO / FLEET PIVOT,1 clear fleet maintenance observation
+6,Cross-network charging incident handoff,10,8,11,9,8,5,3,1,55,PARTNER TRACK,Phase 3/4 charging evidence and integration blockers
+7,Service/repair/OTA evidence export,9,8,8,9,7,5,3,2,51,NO GO GENERIC,OEM service-history incumbents
+8,State Receipt Lite,8,8,7,7,6,6,4,2,48,NO GO,16 OEM app audits and Phase 4 score 56
+9,Vehicle ownership/privacy receipt,8,5,9,8,6,5,3,2,46,NO GO,Authoritative revocation/deletion dependency
+10,OTA incident tracking,11,10,7,8,7,4,3,1,51,NO GO GENERIC,26 negative OTA signals; proprietary rollout history
+11,Configuration recovery journal,9,7,8,7,6,6,4,2,49,NO GO,OEM recovery tooling and safety boundary
+12,Subscription/feature entitlement explainer,7,7,6,7,6,7,4,3,47,NO GO,Existing OEM entitlement and support flows
+13,Accessibility and elderly-driver handover aid,10,6,8,7,5,5,5,2,48,NO GO,Needs direct accessibility validation and vehicle-specific context
+14,Parking/vehicle-dimension confidence card,7,6,6,6,5,5,4,2,41,NO GO,Geometry and map data dependency
+15,Digital-key recovery assistant,9,6,6,6,5,4,3,2,41,NO GO,Security-critical and OEM authorization dependency

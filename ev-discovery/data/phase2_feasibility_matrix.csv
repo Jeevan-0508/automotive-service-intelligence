@@ -1,0 +1,7 @@
+concept,no_integration,public_data,user_authorized_vehicle,cpo_partnership,full_oem,commercial_buyer,decision
+cross-network incident handoff,manual evidence only,static station context,optional vehicle state,high-value partner path,strongest evidence,MSP/CPO/support,conditional go
+service-repair-OTA passport,document upload,partial third-party history,required for authoritative export,dealer/warranty partner,highest completeness,dealer/warranty/marketplace/fleet,conditional investigate
+cross-roaming receipt reconciliation,manual receipt upload,partial tariffs,not sufficient,MSP/CPO export,optional,fleet/employer/dispute team,pivot
+explainable charging cause,manual screenshots,ChargeX-like taxonomy only,optional diagnostics,operator error data,OEM diagnostics,network support,pivot
+departure readiness,manual checklist,weather/site context,required telemetry,optional wallbox/CPO,OEM best placed,OEM/fleet,pivot
+physical fit/accessibility,site/user questionnaire,static metadata,not sufficient,site survey and geometry,optional,CPO/site host,defer

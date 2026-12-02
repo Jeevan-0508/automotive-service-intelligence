@@ -1,0 +1,15 @@
+data_field,source_owner,source_or_api,access,auth,geography,freshness,licensing_or_cost,privacy_risk,OEM_cooperation,decision,confidence
+station IDs and coordinates,Bundesnetzagentur,BNetzA Ladesäulenregister,public JSON/XML,unknown operational terms,Germany,daily,public/CC BY files,low,no,integrate as baseline,high
+static connector/power metadata,Bundesnetzagentur/NAP,AFIR data interfaces,public/NAP access,provider-dependent,EU,static plus update obligations,terms vary,low,no,integrate with provenance,high
+live availability,CPO/NAP/OCPI,operator APIs or OCPI,partner access,usually authenticated,EU/global,near-real-time but partner-specific,commercial/partner terms,low aggregated; higher when session-linked,usually no for station-only,conditional,medium
+tariffs and ad-hoc price,CPO/MSP/OCPI,OCPI tariff data/operator API,public or partner,provider-dependent,EU/global,time-dependent,commercial terms,low,not necessarily,conditional with timestamps,high
+session/CDR/meter values,CPO/MSP,OCPI sessions/CDRs or operator API,partner account,authenticated,EU/global,session-time/post-session,commercial and financial terms,high,not necessarily,conditional with consent,high
+vehicle SOC/range/OEM state,OEM or intermediary,Smartcar/Enode/OEM API,user-authorized OAuth,OAuth or OEM account,brand/model/country dependent,delayed/on-demand/webhook,commercial terms and unknown SLAs,high,yes,verify partner before integrate,high
+vehicle location,OEM or intermediary,Smartcar/Enode/OEM API,user-authorized OAuth,OAuth/OEM,brand/model/country dependent,on-demand/delayed,commercial terms,very high,yes,avoid unless necessary,high
+vehicle diagnostics,OEM/vehicle,OEM API/selected intermediaries,user-authorized and model-specific,OAuth/OEM,limited and variable,event/on-demand,unknown,high,yes,do not assume available,medium
+charging commands,OEM/vehicle,OEM API/Smartcar/Enode,user-authorized command scope,OAuth/OEM,brand/model/country dependent,command result may lag,commercial terms,high safety/security,yes,defer for research-only; no control build,high
+charger protocol traces,CPO/CSMS,OCPP,authorized CSMS relationship,mutual auth/operator access,site/network specific,near-real-time,partner access,high operational,usually no,not available independently,high
+EV-EVSE handshake,vehicle/EVSE,ISO 15118,local protocol,certificates and hardware,session-specific,session-time,standards/licensing,security sensitive,yes for compatibility claims,not a cloud API,high
+open charging registry,community/aggregator,Open Charge Map,API key,API key,Global,not guaranteed live,free basic/no SLA/mixed licensing,low, no, supplemental only,high
+home energy telemetry,charger/EMS/OEM,evcc/Enode/vendor APIs,user setup or commercial integration,provider-specific,Global,near-real-time,open-source or commercial terms,high when linked to routines,maybe,validate integration,medium
+accessibility geometry,site operator/public,AFIR/OCPI/field survey,public if published or manual collection,none/partner,EU/global,static/stale risk,coverage and collection cost,low/public but sensitive needs,not necessarily,unknown until site validation,medium

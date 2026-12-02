@@ -1,0 +1,52 @@
+manufacturer,country_group,coverage_status,models_or_ecosystem_reviewed,verified_source_ids,notes
+BMW,Germany,deep,BMW Maps/Connected Charging,SRC-009,model/software and market caveats remain
+MINI,Germany,planned,, ,not deeply verified in this snapshot
+Volkswagen,Germany,deep,ID route planning and software,SRC-011,model/software/region vary
+Audi,Germany,deep,e-tron route planning and thermal management,SRC-010,model scope varies
+Mercedes-Benz,Germany,deep,MB.CHARGE Public and charging history,SRC-016;SRC-020,provider/OEM boundary visible
+Porsche,Germany,deep,Plug & Charge and charging history,SRC-014,model/contract dependent
+smart,Germany,planned,, ,not deeply verified
+Opel,Germany,planned,, ,not deeply verified
+MAN,Germany,planned,, ,commercial/fleet deep dive pending
+Tesla,United States,deep,Trip planner and China support/invoices,SRC-012;SRC-024;SRC-025,regional differences explicit
+Ford,United States,partial,Plug & Charge ecosystem, ,feature evidence from agent memo; source-register expansion pending
+Chevrolet,United States,partial,NACS/CCS fit evidence, ,red-team source; detailed OEM feature audit pending
+Cadillac,United States,planned,, ,not deeply verified
+Rivian,United States,planned,, ,not deeply verified
+Lucid,United States,planned,, ,not deeply verified
+GMC,United States,planned,, ,not deeply verified
+Hyundai,South Korea,deep,scheduled charging, conditioning, Bluelink,SRC-013,EU model and feature variation
+Kia,South Korea,deep,Kia Connect charging and route features,SRC-015,subscription/model/country caveats
+Genesis,South Korea,planned,, ,not deeply verified
+Toyota,Japan,planned,, ,not deeply verified
+Lexus,Japan,planned,, ,not deeply verified
+Nissan,Japan,planned,, ,not deeply verified
+Honda,Japan,planned,, ,not deeply verified
+Mazda,Japan,planned,, ,not deeply verified
+Subaru,Japan,planned,, ,not deeply verified
+Mitsubishi,Japan,planned,, ,not deeply verified
+BYD,China,partial,App/digital key and support ecosystem, ,agent memo source; Europe-specific deep audit pending
+Denza,China,planned,, ,not deeply verified
+NIO,China,partial,app/battery swap references, ,discovery only
+XPeng,China,planned,, ,not deeply verified
+Zeekr,China,planned,, ,not deeply verified
+Xiaomi,China,planned,, ,not deeply verified
+Li Auto,China,planned,, ,not deeply verified
+AITO,China,planned,, ,not deeply verified
+Geely,China,planned,, ,not deeply verified
+MG,China/Europe,planned,, ,not deeply verified
+Leapmotor,China/Europe,planned,, ,not deeply verified
+Chery,China,planned,, ,not deeply verified
+Great Wall Motor,China,planned,, ,not deeply verified
+Volvo,Europe,planned,, ,not deeply verified
+Polestar,Europe,planned,, ,not deeply verified
+Renault,Europe,partial,owner observation and EV ecosystem discovery, ,deep feature audit pending
+Peugeot,Europe,planned,, ,not deeply verified
+Citroën,Europe,planned,, ,not deeply verified
+Škoda,Europe,deep,Powerpass billing and owner observations,SRC-021,history export/delay issue documented
+CUPRA,Europe,partial,Elli Smart Charging owner observation, SRC-048,not a full OEM audit
+Fiat,Europe,planned,, ,not deeply verified
+Dacia,Europe,planned,, ,not deeply verified
+Jaguar,Europe,planned,, ,not deeply verified
+VinFast,International,planned,, ,not deeply verified
+Tata Motors,India,planned,, ,not deeply verified

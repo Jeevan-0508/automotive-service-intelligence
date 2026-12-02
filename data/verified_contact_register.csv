@@ -1,0 +1,9 @@
+company,contact_type,public_route,contact_or_role,geography,accessibility,commercial_relevance,verification_date,notes
+BMW,official careers,https://www.bmwgroup.jobs/de/en/jobs.html,recruiting/application channel,Munich/Bavaria,high,high,2026-12-02,No individual hiring-manager contact asserted
+Mercedes-Benz,official careers,https://group.mercedes-benz.com/career/,recruiting/application channel,Germany,medium,high,2026-12-02,Role-specific posting used for risk track
+Audi,official careers,https://jobs.volkswagen-group.com/Audi?locale=en_US,recruiting/application channel,Ingolstadt/Bavaria,high,high,2026-12-02,Individual customer-care role not independently exposed on official detail page
+Volkswagen Group,official careers,https://www.volkswagen-group.com/en/careers-with-the-group-16105,recruiting/application channel,Germany,high,high,2026-12-02,CARIAD vacancy anchor verified
+Porsche,official careers,https://jobs.porsche.com/?ac=start&language=2,recruiting/application channel,Germany,high,high,2026-12-02,Consulting and MHP role anchors verified
+Bosch,official careers,https://jobs.bosch.de/,recruiting/application channel,Germany,high,high,2026-12-02,IT leadership program anchor verified
+Continental,official careers,https://jobs.continental.com/,recruiting/application channel,Germany,high,high,2026-12-02,Governance role anchor verified; automotive context separated from AUMOVIO
+Schaeffler,official careers,https://www.schaeffler.de/en/careers/jobsearch/,recruiting/application channel,Regensburg/Herzogenaurach,high,high,2026-12-02,Two Bavaria role anchors verified

@@ -1,0 +1,11 @@
+opportunity,score,decision,rationale
+State Receipt Lite,69,CONDITIONAL GO,"Small OEM-app feature; production value depends on authoritative acknowledgement events."
+Cross-network charging incident handoff,66,CONDITIONAL GO,"Manual-first partner track; broad diagnosis and recovery rejected."
+Workshop symptom diary,65,GO FOR VALIDATION,"Dealer-owned and manual-first; value measured by first-visit resolution."
+Ownership and driver-handover privacy receipt,63,CONDITIONAL GO,"Requires authoritative revocation/deletion status and security review."
+Service repair OTA evidence export,59,PIVOT,"Named buyer only; Mercedes and Porsche incumbents reduce generic gap."
+Digital-key recovery state machine,58,INVESTIGATE,"Security-sensitive and OEM-specific; no key commands in prototype."
+VIN/software/market capability explanation card,57,INVESTIGATE,"Useful explanation layer; catalogue freshness is the main risk."
+Fleet unavailability reason packet,55,PIVOT,"B2B fleet-only; telematics and employee privacy burden."
+Campaign/recall/OTA eligibility explanation,53,PIVOT,"Safety and jurisdiction constraints; never claim roadworthiness."
+Exception-only departure readiness,51,REJECT BROAD,"Retain only as a subflow of state freshness."

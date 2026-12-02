@@ -1,0 +1,16 @@
+competitor,category,feature,current_status,region_or_coverage,limitation_for_leading_wedge,evidence_source,assessment
+ABRP,route planning,live EV routing and charger stops,released,Global/market dependent,does not provide cross-network support evidence handoff,SRC-033,already solved for routing; not adequate for handoff
+PlugShare,charging discovery,community reviews/check-ins and availability,released,Global,community data is not authoritative and does not unify vehicle/payment evidence,SRC-034,partial
+Chargeprice,pricing,price comparison across charging offers,released,Europe,does not resolve failed session ownership or signed evidence,SRC-035,partial
+evcc,home energy,solar/dynamic tariff charging and history,released,Global/self-hosted,home-energy scope; not public charging support,SRC-036,not direct duplication
+Smartcar,vehicle data,normalized EV signals and commands,released,brand/model/country dependent,requires user authorization and does not supply EVSE/payment evidence,SRC-026;SRC-027,building block not full solution
+Enode,vehicle/energy data,connected EV/charger data and smart charging,released,commercial coverage dependent,commercial terms and provider-specific signals unknown,SRC-028,building block not full solution
+ChargePoint Assure,operator service,proactive monitoring and remote troubleshooting,released,ChargePoint-managed assets,not cross-network or vehicle-side,SRC-058,partial
+EVgo support/ReNew,operator service,network support and reliability program,released,US/EVgo,network-specific and escalation can persist,SRC-030,partial
+OCPP DebugKit,developer tooling,OCPP trace diagnostics,open source,Global,requires authorized traces; not consumer workflow,red-team evidence,not adequate alone
+OEM route planners,routing,charging stops/occupancy/preconditioning,released,brand/model/market dependent,already crowded and not support handoff,SRC-009;SRC-010;SRC-011;SRC-012,reject as generic opportunity
+OEM charging history,history,session history and invoices,released,brand/provider dependent,portals split by provider; export and timing gaps remain,SRC-017;SRC-018;SRC-019;SRC-020;SRC-021,partial
+Network-specific recovery,support,remote reset/alternate charger/report issue,released,network dependent,customer still crosses ownership boundaries,SRC-023;SRC-024,partial
+Wallbox Ready-by,departure readiness,departure-time charging confirmation,released,selected hardware/integrations,requires supported charger and OEM API; not universal,SRC-030,partial
+Accessibility-aware routing,accessibility,accessibility scoring/prototypes,prototype/patent,selected academic/US contexts,no verified live site geometry or universal production coverage,red-team evidence,validate further only
+Octopus Electroverse dispute,support handoff,manual dispute evidence assembly,released,market dependent,explicitly requires user screenshots/receipts/photos,red-team evidence,confirms problem remains

@@ -1,0 +1,20 @@
+reference,category,applicant_or_source,overlap,source_url,assessment
+WO2025259979A1,charging-session diagnostics,unknown,fault context and support-agent actions,https://patents.google.com/patent/WO2025259979A1/en,high overlap; no legal conclusion
+US20250368077A1,charging fault explanation,Ford,natural-language fault and remedy/payment alternative,https://patents.google.com/patent/US20250368077A1/en,high overlap; published application
+WO2024039202A1,EVSE self-diagnosis,unknown,remote charger fault diagnosis,https://patents.google.com/patent/WO2024039202A1/en,high overlap; deployment unknown
+US11241972B2,charger responsibility,unknown,charger-caused failure and alternative recommendation,https://patents.google.com/patent/US11241972B2/en,high overlap; issued patent record
+WO2021068947A1,responsibility classification,unknown,charger/vehicle/human abnormal-order classification,https://patents.google.com/patent/WO2021068947A1/en,very high overlap
+US20240351467A1,fleet/operator reporting,BMW,charging fault report to operator and others,https://patents.google.com/patent/US20240351467A1/en,high overlap
+EP4405195B1,station defect analytics,Mercedes,cluster analysis of charging-station defects,https://patents.google.com/patent/EP4405195B1/en,high overlap
+WO2023105093A1,station retest,Eclever,retest station with another vehicle,https://patents.google.com/patent/WO2023105093A1/en,adjacent overlap
+US12756179B2,remote recovery,AmpUp,remote charger test and recovery,https://patents.google.com/patent/US12756179B2/en,high overlap
+WO2024106871A1,vehicle diagnostics,Renault Korea,diagnostic data over CP/PP to maintenance server,https://patents.google.com/patent/WO2024106871A1/en,adjacent overlap
+WO2024177388A1,connected diagnostics,Meta Mobility,OBD/cloud/OTA diagnostic flow,https://patents.google.com/patent/WO2024177388A1/en,adjacent overlap
+US20250381865A1,cable compatibility,Toyota,cable and compatibility detection,https://patents.google.com/patent/US20250381865A1/en,adjacent overlap
+WO2023192383A1,accessibility,Volta,accessibility assistance notification,https://patents.google.com/patent/WO2023192383A1/en,adjacent overlap
+WO2024100424A1,accessible hardware,unknown,accessible charging cable hardware,https://patents.google.com/patent/WO2024100424A1/en,adjacent overlap
+US20250106008A1,digital key handover,BMW,digital-key transfer workflow,https://patents.google.com/patent/US20250106008A1/en,adjacent overlap
+US20200361335A1,digital key transfer,unknown,mobile-to-mobile electronic key transfer,https://patents.google.com/patent/US20200361335A1/en,adjacent overlap
+ISO15118,charging standard,ISO,vehicle-grid communication and authorization,https://www.iso.org/standard/77845.html,standards constraint
+IEC61851,charging standard,IEC,conductive charging system requirements,https://webstore.iec.ch/en/publication/33644,standards constraint
+OCPP201,charging standard,Open Charge Alliance,station management and telemetry interface,https://openchargealliance.org/wp-content/uploads/2023/07/new_in_ocpp_201-v10.pdf,standards constraint

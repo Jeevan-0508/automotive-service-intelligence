@@ -1,0 +1,32 @@
+provider,region,coverage_status,feature_or_issue_reviewed,verified_source_ids,notes
+IONITY,Europe,deep,invoices, support and failure recovery,SRC-017,network-specific support
+EnBW mobility+,Germany,deep,AutoCharge, field service, status/app,SRC-022;SRC-023;SRC-050,network-specific capabilities
+Tesla Supercharger,Global/China,deep,trip planning, reporting and invoice support,SRC-012;SRC-024;SRC-025,regional differences
+Electrify America,US,partial,Plug & Charge/charging reliability, ,deep source collection pending
+ChargePoint,Global,partial,support, station reporting and receipts, ,red-team sources; source expansion pending
+Shell Recharge,Global,partial,roaming/payment and migration complaints, ,owner evidence plus provider deep dive pending
+Fastned,Europe,deep,receipts and registration/owner evidence,SRC-018;SRC-051,provider docs and store reviews
+Allego,Europe,partial,communication and refund complaints,SRC-058,customer evidence; product docs pending
+Aral pulse,Germany,deep,receipt ownership and roaming,SRC-019,provider FAQ
+E.ON Drive,Europe,planned,, ,not deeply verified
+TotalEnergies,Europe,partial,owner-reported failures, ,not a provider feature audit
+Mer,Europe,planned,, ,not deeply verified
+EVgo,US,partial,support and ReNew/red-team,SRC-030,operator scope only
+ABB E-mobility,Global,partial,owner-reported multi-network failures, ,not operator audit
+Siemens,Global,planned,, ,not deeply verified
+Kempower,Global,planned,, ,not deeply verified
+Alpitronic,Europe,planned,, ,not deeply verified
+Wallbox,Global,partial,Ready-by/departure readiness, ,red-team source
+Easee,Europe,planned,, ,not deeply verified
+Zaptec,Europe,planned,, ,not deeply verified
+Octopus Energy/Electroverse,Europe,partial,dispute evidence handoff, ,red-team source
+Elli,Europe,deep,app, wallbox and status complaints,SRC-047;SRC-048,Volkswagen Group ecosystem
+BMW Charging,Europe,partial,route/charging integration, SRC-009,feature evidence via BMW Maps
+Mercedes me/MB.CHARGE,Global,deep,history, invoice, roaming,SRC-016;SRC-020,provider/OEM boundary
+Porsche Charging Service,Europe,partial,history and Plug & Charge,SRC-014,source expansion pending
+PlugShare,Global,deep,community reviews, check-ins, availability,SRC-034,existing solution with data-freshness limits
+Chargemap,Europe,partial,community/app discovery, ,positive counterexample found; deep audit pending
+Chargeprice,Europe,deep,price comparison,SRC-035,existing solution; current coverage/pricing needs verification
+Monta,Europe,planned,, ,not deeply verified
+AMPECO,Global,planned,, ,not deeply verified
+Hubject,Global,partial,roaming/interoperability, ,protocol/industry role; product deep dive pending

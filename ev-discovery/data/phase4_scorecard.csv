@@ -1,0 +1,8 @@
+category,weight,score,weighted_points,rationale
+Customer evidence,25,17,17,"98 relevant problem rows; 11 command-uncertainty, 15 stale-state, 24 remote-command-failure and 30 conflicting-telemetry rows, but complaint-source bias and no interviews."
+Competitive differentiation,20,8,8,"16 OEM apps already provide components such as command history, success/failure, last-known status or timestamps; only the cross-function evidence contract remains incomplete."
+Technical feasibility,20,14,14,"Vendor-neutral architecture and synthetic prototype path are credible; production event correlation, freshness policy and idempotency remain unverified."
+Commercial value,20,10,10,"Operational value is plausible but modeled base hard value is only about €82,811 per 100,000 vehicles before fixed costs and bundling risk."
+Integration feasibility,10,4,4,"Requires an OEM event ledger and authorized read-only vehicle acknowledgement; no named data owner or contract exists."
+Regulatory and security feasibility,5,3,3,"Read-only design is manageable, but GDPR/ePrivacy, cybersecurity, retention, consent and safety-boundary review remain open."
+TOTAL,100,56,56,"Below the 65-point Conditional GO threshold; unresolved integration and differentiation blockers override optimism."

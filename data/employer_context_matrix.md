@@ -1,0 +1,16 @@
+# Employer context and showcase framing
+
+Public company pages establish operating context, not internal pain or hiring-manager approval. Every opportunity below is an inference and should be checked against the exact requisition before use.
+
+| Employer | Public context | Showcase framing | Proposed measures |
+|---|---|---|---|
+| BMW | iFACTORY covers AI, digital twins, logistics and quality monitoring | Manufacturing/service evidence continuity and exception ownership | containment time, recurrence, genealogy completeness |
+| Mercedes-Benz | MO360 links production, quality and supply chain; MB.OS is software-centric | Software-to-service change control and operational handoffs | rollout lead time, defect rate, case completeness |
+| Audi | E³ 1.2 architecture, OTA capability, security-by-design and charging technology | Systems evidence across software, customer and service workflows | update success, escaped defects, repeat contacts |
+| Volkswagen | Digital Production Platform spans more than 40 plants; CARIAD develops software at scale | Cross-brand rollout control, exception governance and human decision boundaries | rollout time, adoption, exception closure |
+| Porsche | Strategy 2035 emphasizes digital, AI, resilient operations and service quality | Premium, provenance-labelled service experience | complete-case rate, first-time resolution, repeat contacts |
+| Bosch | Connected Industry AI and ESI[tronic] diagnostics are documented capabilities | Improve evidence entering existing industrial and aftermarket workflows | root-cause time, diagnostic time, rework |
+| Continental / AUMOVIO | Continental completed automotive spin-off in 2025; manufacturing IT and smart-fleet context remains public | Cross-plant data flow, quality actions and field-to-service signals | data latency, downtime closure, quality escapes |
+| Schaeffler | Vitesco integration, smart factories, digital twins and process governance are documented | Integration control room for harmonization, ownership and exceptions | harmonization, duplicate retirement, exception aging |
+
+Sources: [BMW production](https://www.bmwgroup.com/en/company/production.html), [Mercedes MO360](https://group.mercedes-benz.com/company/production/), [Mercedes MB.OS](https://group.mercedes-benz.com/careers/about-us/mercedes-benz-operating-system/), [Audi E3](https://www.audi.com/en/media-releases/a-technological-leap-in-electric-mobility-and-the-e3-12-electronic-architecture-15954), [Volkswagen production](https://annualreport2024.volkswagen-group.com/group-management-report/sustainable-value-enhancement/production.html), [CARIAD](https://www.volkswagen-group.com/en/cariad-16008), [Porsche strategy](https://newsroom.porsche.com/en/annual-sustainability-report/from-the-company/strategy/), [Bosch industry](https://www.bosch.com/products-and-services/industry-and-trades/), [Bosch ESI[tronic]](https://www.boschaftermarket.com/gb/en/diagnostics/ecu-diagnosis/esitronic/), [Continental spin-off](https://www.continental.com/en/investors/events/spin-off-automotive/), [Schaeffler integration](https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88049282), [Schaeffler smart factory](https://www.schaeffler.com/en/media/stories/digitalization-stories/smart-factory/).

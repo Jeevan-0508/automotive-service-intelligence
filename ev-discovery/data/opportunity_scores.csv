@@ -1,0 +1,9 @@
+opportunity,customer_pain,frequency,solution_gap,technical_feasibility,data_availability,oem_integration,commercial_value,german_relevance,penalties,total,decision,rationale
+Cross-network charging incident handoff and evidence bundle,16,8,16,11,6,7,8,5,-7,70,CONDITIONAL GO,"Narrow read-only handoff survives; broad diagnosis/recovery is rejected because enterprise and network tools already cover controlled domains."
+Connected-vehicle service repair OTA evidence passport,15,7,14,8,4,6,9,4,-8,59,CONDITIONAL GO / INVESTIGATE,"Strong non-charging pain and clearer buyer hypotheses, but OEM access, authorization and buyer willingness are unresolved."
+Cross-roaming tariff and receipt reconciliation,14,8,13,9,7,6,7,5,-12,57,PIVOT,"Provider histories and price tools exist; only a portable evidence/dispute packet remains plausible."
+Explainable charging failure cause and next action,16,8,12,9,5,7,7,5,-13,56,PIVOT,"ChargeX and operator diagnostics create high overlap; only uncertainty-aware routing remains."
+Departure readiness confidence check,14,7,11,9,6,7,7,5,-12,54,PIVOT,"Scheduling and preconditioning are widespread; residual value is freshness and exception handling."
+Physical charger fit and bay accessibility confidence,15,6,13,6,4,6,6,5,-17,44,NO GO / DEFER,"Physical geometry and cable reach remain weakly available; binary accessibility claims are unsafe."
+Generic EV route planner/dashboard,12,9,4,14,9,6,5,4,-18,45,REJECT,"ABRP, PlugShare, OEM route planners and charging maps adequately cover the broad category."
+Accessibility-aware charger map with binary labels,15,5,8,6,3,5,5,5,-17,35,NO GO / DEFER,"Need validated physical/site data; binary claims are unsafe and misleading."

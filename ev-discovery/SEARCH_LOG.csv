@@ -1,0 +1,26 @@
+search_id,date,language,query,scope,notes
+Q-001,2026-12-01,DE,site:adac.de Elektroauto Ladeprobleme App Ladestation Erfahrungsbericht,ADAC and German charging friction,found ADAC guidance and satisfaction evidence
+Q-002,2026-12-01,EN,EV charging session failed app support receipt,owner/community,found Reddit and support evidence
+Q-003,2026-12-01,EN,AFIR alternative fuels infrastructure data payment transparency official,EU regulation,found AFIR and Implementing Regulation 2025/655
+Q-004,2026-12-01,EN,ChargeX minimum required error codes EV charging,diagnostics,found INL/ChargeX 26-code proposal
+Q-005,2026-12-01,EN,Open Charge Map API EV charging,API feasibility,found API key, licensing, fair-use and no-SLA notes
+Q-006,2026-12-01,DE,Bundesnetzagentur Ladesäulenregister API CSV,DE data,found daily JSON/XML interface and monthly files
+Q-007,2026-12-01,EN,Smartcar EV API charging status,vehicle API,found OAuth/signal/compatibility evidence
+Q-008,2026-12-01,EN,Enode EV charging API vehicle data,vehicle API,found public data guide; commercial terms unknown
+Q-009,2026-12-01,EN,OEM EV app charging history receipts scheduling,OEM features,found BMW/Audi/VW/Tesla/Hyundai/Kia/Mercedes/Porsche/Škoda
+Q-010,2026-12-01,ZH,电动汽车 充电 失败 App 车主 抱怨 充电桩,Chinese owner evidence,found app fragmentation and jump/failure reports
+Q-011,2026-12-01,KO,전기차 충전 실패 앱 불편 사용자 불만,Korean owner evidence,found survey/report on failures and payment
+Q-012,2026-12-01,JA,電気自動車 充電 アプリ 使いにくい 口コミ,Japanese owner evidence,found GogoEV and video discussion; deeper evidence pending
+Q-013,2026-12-01,FR,voiture électrique borne recharge application problème avis,French owner evidence,found Trustpilot,Reddit and media reports
+Q-014,2026-12-01,EN,ABRP PlugShare Chargeprice evcc features,commercial/open-source duplication,found existing route/review/price/home-energy features
+Q-015,2026-12-01,EN,EV charging diagnostics patent cross network evidence handoff,patent/red-team,found prior art and operator-specific products; no FTO claim
+Q-P2-001,2026-12-02,EN/DE/ZH/KO/JA/FR,EV digital key OTA app sync climate ownership transfer parking service fleet owner evidence,non-charging adversarial discovery,added 44 traceable observations across non-charging workflows; depth remains uneven
+Q-P2-002,2026-12-02,EN,ChargeX Hubject AMPECO Driivz Monta GreenFlux Virta EV Connect Last Mile Solutions IONITY EnBW Tesla BMW Mercedes Elli support,competitor destruction,enterprise and network/OEM coverage makes broad CHARGE//RESOLVE a no-go
+Q-P2-003,2026-12-02,EN,EV charging fault diagnosis responsibility classification patent prior art,patent/prior-art expansion,19 patent/application/standard/academic signals reviewed; no legal opinion
+Q-P3-001,2026-12-02,EN/DE/FR/ES/SR,OEM app digital key profile handover resale OTA app sync connectivity winter parking elderly rental fleet owner reports,Phase 3 owner evidence,added 75 owner observations focused on non-charging workflows; anecdotal and non-representative
+Q-P3-002,2026-12-02,EN/DE,vehicle-state freshness OTA symptom timeline service history digital-key recovery feature entitlement competitor audit,Phase 3 micro-innovation,12 small features compared against OEMs suppliers third parties open source academic research and prior art
+Q-P3-003,2026-12-02,EN,OEM vehicle status digital key service history OTA standards and APIs,Phase 3 feasibility,public documentation used as evidence of integration patterns only; no proprietary access or commands
+Q-P4-001,2026-12-02,EN/DE,official OEM app remote lock climate charge status location windows preconditioning command history timestamps stale indicators,Phase 4 competitive invalidation,16 OEM apps audited; generic command receipt components are already distributed across OEMs
+Q-P4-002,2026-12-02,EN,State Receipt Lite stale state command uncertainty remote functions owner observations,Phase 4 problem validation,99 topical rows extracted from 150; 98 problem rows; no interviews fabricated
+Q-P4-003,2026-12-02,EN,vehicle acknowledgement event correlation freshness idempotency offline conflicting telemetry architecture,Phase 4 technical feasibility,synthetic/manual architecture feasible; production event contract absent
+Q-P4-004,2026-12-02,EN,connected vehicle support contact cost duplicate command reduction OEM digital services business case,Phase 4 commercial assessment,planning assumptions only; base hard value €82,811 per 100,000 vehicles before fixed costs
