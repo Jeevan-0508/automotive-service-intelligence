@@ -8,7 +8,7 @@ Serve the `dist` directory with a static HTTP server and open `dist/index.html`.
 
 ## Hosted
 
-- The repository is private.
+- The repository is public at `https://github.com/Jeevan-0508/automotive-service-intelligence`.
 - The deployed site contains only the `dist` output and public/synthetic research artifacts.
 - No credentials, vehicle commands, customer records, private employment material, or proprietary API access are required.
 - Recheck `public_demo_manifest.md` and the accountability files before every release.
@@ -16,7 +16,7 @@ Serve the `dist` directory with a static HTTP server and open `dist/index.html`.
 
 ## Release checks
 
-1. Confirm the repository remains private.
+1. Confirm the repository is public and anonymous clone/raw-file access works.
 2. Scan the source for credentials and personal employment documents.
 3. Open the public HTTPS URL in a fresh browser session.
 4. Verify navigation, case capture, local save/retrieve, evidence handoff, export, deletion, and integrity status.
