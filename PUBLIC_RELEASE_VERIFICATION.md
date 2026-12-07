@@ -13,7 +13,10 @@ This public repository contains the sanitized Automotive Service Intelligence em
 - Repository secret scan: no credential/private-key/token pattern found in tracked release files.
 - Tracked private-material scan: no CV, resume, office document, key or credential artifact found.
 - Static demo: public HTTPS site returned HTTP 200.
-- Anonymous GitHub clone/raw-file access: record the post-publicification result here before announcing the release.
+- Anonymous GitHub clone access: PASS — unauthenticated `git ls-remote` returned `main` at `413944314f32f5fb56eac799e573ef0eaed300b8`.
+- Anonymous GitHub repository page: PASS — HTTP 200.
+- Anonymous raw README access: PASS — HTTP 200; showcase text and the private-material boundary are present.
+- Public HTTPS demo: PASS — HTTP 200.
 
 ## Public claims
 
